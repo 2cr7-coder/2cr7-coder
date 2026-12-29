@@ -13,6 +13,7 @@ the database, and the deploy.
       <p>Address translation through multi-level page tables and a TLB, five page-replacement policies,
       five access patterns and an EMAT model. Python, standard library only, 166 tests, with a browser
       GUI running over the same engine as the command line.</p>
+      <p><a href="https://2cr7-coder.github.io/Operating-Systems-Virtual-Memory-Simulation/">Open the live page</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/2cr7-coder/student-talent-directory">
