@@ -16,7 +16,7 @@ the database, and the deploy.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/2cr7-coder/student-talent-directory">
-        <img src="https://raw.githubusercontent.com/2cr7-coder/student-talent-directory/main/docs/screenshots/04-add-student.png" alt="Student Talent Directory: the add-student form">
+        <img src="https://raw.githubusercontent.com/2cr7-coder/student-talent-directory/main/docs/screenshots/02-dashboard.png" alt="Student Talent Directory: the dashboard">
       </a>
       <h3><a href="https://github.com/2cr7-coder/student-talent-directory">Student Talent Directory</a></h3>
       <p>PHP 8 and MySQL admin application: sign-in, full CRUD, skills and clubs as many-to-many,
